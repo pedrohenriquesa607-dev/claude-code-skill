@@ -16,7 +16,7 @@ Quem é o usuário e em que contexto ele trabalha. Atualize quando algo mudar.
 | claude-code-skill | Repositório de skills, MCP e memória persistente do Claude Code | ativo | 2026-11-22 |
 | sites NexCode | Sites de clientes publicados pelo agente em nexcode.pedrohenriquesa607.workers.dev/<nome> | ativo | 2026-11-23 |
 | painel-tarefas | Painel de tarefas na Cloudflare (painel-tarefas.pedrohenriquesa607.workers.dev) com agente de hora em hora; instalado como app (PWA); arquivos anexados, avisos, conversa, prazos, repetições, compartilhar | ativo | 2026-11-23 |
-| V12 Apex | Conceito de hipermoto (projeto criativo): V12 8.0 biturbo, 1.500 cv, carbono/alumínio; ficha do ChatGPT adotada; manter princípios da ficha original; mínimo 500 km/h, alvo 600 km/h com piloto sentado; corrente reforçada, 1.500 cv livres, visual igual à moto carenada da imagem original, sem cápsula (decisão 5); referência oficial é a imagem original enviada pelo usuário; só modificações básicas; custo total ~R$ 50-105 mi | ativo | 2026-12-05 |
+| V12 Apex | Conceito de hipermoto (projeto criativo): V12 8.0 biturbo, 1.500 cv, carbono/alumínio; ficha do ChatGPT adotada; manter princípios da ficha original; mínimo 500 km/h, alvo 600 km/h com piloto sentado; corrente reforçada, 1.500 cv livres, visual igual à moto carenada da imagem original, sem cápsula (decisão 5); referência oficial é a imagem original enviada pelo usuário, sem nenhuma modificação; custo total ~R$ 50-105 mi | ativo | 2026-12-05 |
 
 ## Contexto relevante
 - Publica vários sites na Cloudflare Workers (conta pessoal; subdomínio pedrohenriquesa607.workers.dev). (2026-11-22)

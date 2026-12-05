@@ -16,4 +16,4 @@ Como o usuário gosta que eu trabalhe. Formato de cada entrada:
 - _(a preencher)_
 
 ## Evitar
-- Mudar o projeto além do que o usuário pediu; manter os princípios e o visual que ele escolheu (V12 Apex: moto carenada, nunca cápsula). (2026-12-05)
+- Mudar o projeto além do que o usuário pediu; manter os princípios e o visual que ele escolheu (V12 Apex: moto carenada, nunca cápsula; não editar a imagem original). (2026-12-05)
