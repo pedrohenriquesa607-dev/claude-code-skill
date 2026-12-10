@@ -13,3 +13,4 @@ em forma de "viagem pela galáxia" (3D com three.js, sem build).
   porque o prazo era o dia seguinte e não havia como criar um site novo sem chave da Cloudflare.
 - Para ter um link sem "nexcode": enviar a pasta `public/` pelo painel da Cloudflare
   (Workers e Pages > Criar > Pages > Enviar ativos), projeto `tia-maura`.
+- Ao mudar app.js ou estilo.css, aumentar o `?v=` em index.html: o servidor deixa o navegador guardar esses arquivos por 1 hora.
