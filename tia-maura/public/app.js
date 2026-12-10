@@ -17,53 +17,77 @@ const PARADAS = [
     id: 'inicio',
     kicker: 'Uma surpresa da turma do 9º ano',
     titulo: 'Tia Maura, preparamos uma <em>viagem</em> para você.',
-    texto: 'Ela passa por tudo o que vivemos juntos. Siga até o centro da galáxia: tem um convite esperando por você lá.',
+    texto: [
+      'Antes de tudo, a gente queria te dizer obrigado. E como um obrigado só não cabia, fizemos esta viagem: cada estrela guarda um pedaço do caminho que você fez ao nosso lado.',
+      'Vá com calma, leia cada parada com carinho. No centro da galáxia tem um convite esperando por você.',
+    ],
     botao: 'Começar a viagem',
   },
   {
     id: 'caminho',
     kicker: 'Parada 1',
     titulo: 'Desde pequenos até aqui.',
-    texto: 'Você chegou quando a gente ainda era pequeno, aprendendo as primeiras letras. E continuou com a gente, ano após ano, até o 9º ano. Cada estrela deste caminho é um pedaço dessa história.',
+    texto: [
+      'Você conheceu a gente quando ainda éramos pequenos: mochila quase maior que a gente, letra torta no caderno e um pouco de medo de errar.',
+      'Você teve paciência com cada um, ano após ano, até chegarmos ao 9º ano. As estrelas deste caminho começam pequenas e vão ficando mais fortes. Foi assim que a gente cresceu: com você por perto.',
+    ],
   },
   {
     id: 'agua',
     kicker: 'Parada 2 · Dia Mundial da Água',
     titulo: 'Cada data virava uma <em>festa</em> de aprender.',
-    texto: 'Você ensaiava com a gente, organizava tudo e ficava do nosso lado em cada apresentação. Até de máscara dava para ver o sorriso.',
+    texto: [
+      'Você nunca deixou uma data passar em branco. Ensaiava com a gente, organizava tudo, cuidava de cada detalhe e ficava do nosso lado na hora de apresentar.',
+      'Mesmo naquele tempo difícil, de máscara e distância, você fez a escola continuar sendo um lugar de alegria. Por trás da máscara, dava para ver o seu sorriso orgulhoso da gente.',
+    ],
     foto: 'fotos/agua.jpg',
   },
   {
     id: 'livro',
     kicker: 'Parada 3 · Dia Nacional do Livro',
     titulo: 'Com você, um livro também era uma <em>viagem</em>.',
-    texto: 'Foi nas suas aulas que muitos de nós descobriram o gosto pelas histórias. Esta viagem pela galáxia começou ali.',
+    texto: [
+      'Foi com você que muitos de nós descobriram que um livro também é uma viagem. Você lia com a gente, contava histórias e fazia cada página parecer um mundo novo.',
+      'Talvez por isso esta homenagem seja uma viagem pela galáxia: foi você quem ensinou a gente a imaginar longe e a sonhar grande.',
+    ],
     foto: 'fotos/livro.jpg',
   },
   {
     id: 'pascoa',
     kicker: 'Parada 4 · Páscoa',
     titulo: 'Você ensinou muito mais que conteúdo.',
-    texto: 'Ensinou a gente a cuidar uns dos outros, a dividir e a agradecer. Isso a gente leva para a vida inteira.',
+    texto: [
+      'Você ensinou a gente a dividir, a pedir desculpas, a agradecer e a cuidar uns dos outros.',
+      'Muitas das suas lições não estavam no quadro, mas são as que a gente vai levar para a vida inteira. Quando a gente crescer, vai lembrar de você em cada gesto de carinho que fizer por alguém.',
+    ],
     foto: 'fotos/pascoa.jpg',
   },
   {
     id: 'escudo',
     kicker: 'Parada 5',
     titulo: 'Quando você nos <em>defendeu</em>.',
-    texto: 'Teve dias em que tudo parecia grande demais para a gente. E você ficou do nosso lado, mesmo quando era mais fácil não ficar. Obrigado por ser o nosso escudo.',
+    texto: [
+      'Teve dias em que tudo parecia grande demais para a gente. Dias de bronca, de medo, de coisas que pareciam injustas.',
+      'E você ficou do nosso lado, mesmo quando era mais fácil não ficar. Acreditou na gente quando nem a gente acreditava. Você foi o nosso escudo, tia, e isso a gente nunca vai esquecer.',
+    ],
   },
   {
     id: 'coracao',
     kicker: 'Parada 6',
     titulo: 'Quando você se preocupou com <em>cada um</em> de nós.',
-    texto: 'Cada estrela aqui é um de nós. Você percebia quem estava triste, quem tinha faltado, quem precisava de ajuda. E cuidou de cada uma delas.',
+    texto: [
+      'Cada estrela aqui é um de nós. Você sabia o nome, o jeito e a história de cada uma delas.',
+      'Percebia quem chegava triste, quem tinha faltado, quem estava com dificuldade e só precisava de um abraço ou de uma palavra. Você nunca viu só uma turma: viu cada um de nós. E cuidou de cada estrela como se ela fosse única.',
+    ],
   },
   {
     id: 'convite',
     kicker: 'O centro da galáxia',
     titulo: 'Você nos acompanhou até <em>aqui</em>.',
-    texto: 'Agora queremos você com a gente na confraternização de fim do 9º ano. Não seria a mesma coisa sem você.',
+    texto: [
+      'Agora a gente está terminando o 9º ano. É o fim de uma etapa que começou lá atrás, com você segurando a nossa mão nas primeiras letras.',
+      'E essa etapa não estaria completa sem você. Queremos você com a gente na nossa confraternização, para celebrar tudo o que vivemos juntos. A sua presença é o nosso maior presente.',
+    ],
     botao: 'Eu vou!',
     final: true,
   },
@@ -72,7 +96,7 @@ const PARADAS = [
 const DEPOIS_DO_SIM = {
   kicker: 'Confirmado',
   titulo: 'Obrigado, <em>tia Maura</em>.',
-  texto: 'A turma vai ficar muito feliz. A gente te espera lá.',
+  texto: ['Você acabou de deixar a turma inteira feliz. A gente te espera lá, com o coração cheio de gratidão. Obrigado por tudo, por todos esses anos.'],
 };
 
 // ---------------------------------------------------------------
@@ -98,24 +122,52 @@ const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const celular = matchMedia('(pointer: coarse)').matches || Math.min(innerWidth, innerHeight) < 600;
 
 let atual = 0;
+let parte = 0; // qual trecho do texto da parada está aparecendo
 let voando = false;
 let confirmou = false;
+let aoTrocarTexto = () => {};
+
+const textosDe = (i) => (PARADAS[i].final && confirmou ? DEPOIS_DO_SIM.texto : PARADAS[i].texto);
 
 function escreverPainel(i) {
   const p = PARADAS[i];
   const dados = (p.final && confirmou) ? { ...p, ...DEPOIS_DO_SIM } : p;
+  const textos = textosDe(i);
+  const ultima = parte >= textos.length - 1;
   ui.kicker.textContent = dados.kicker;
   ui.titulo.innerHTML = dados.titulo;
-  ui.texto.textContent = dados.texto;
-  ui.convite.hidden = !p.final;
-  ui.assinatura.hidden = !p.final;
-  ui.voltar.hidden = i === 0;
+  ui.texto.textContent = textos[Math.min(parte, textos.length - 1)];
+  ui.convite.hidden = !(p.final && ultima);
+  ui.assinatura.hidden = !(p.final && ultima);
+  ui.voltar.hidden = i === 0 && parte === 0;
   ui.whatsapp.hidden = !(p.final && confirmou && CONFIG.whatsapp);
   if (p.final && confirmou) ui.avancar.textContent = 'Ver a viagem de novo';
+  else if (!ultima) ui.avancar.textContent = 'Continuar';
   else ui.avancar.textContent = p.botao || 'Continuar';
   [...ui.progresso.children].forEach((li, k) => {
     li.className = k === i ? 'ativo' : (k < i ? 'feito' : '');
   });
+}
+
+// Troca o trecho do texto com um esmaecer suave, sem mudar de parada.
+function trocarTexto() {
+  ui.texto.classList.add('trocando');
+  setTimeout(() => {
+    escreverPainel(atual);
+    ui.texto.classList.remove('trocando');
+    aoTrocarTexto();
+  }, 320);
+}
+
+// Avança um trecho; devolve true se ainda havia texto na mesma parada.
+function proximoTrecho() {
+  if (PARADAS[atual].final && confirmou) return false;
+  if (parte < textosDe(atual).length - 1) { parte++; trocarTexto(); return true; }
+  return false;
+}
+function trechoAnterior() {
+  if (parte > 0) { parte--; trocarTexto(); return true; }
+  return false;
 }
 
 // ---------------------------------------------------------------
@@ -136,16 +188,20 @@ if (!renderer) {
   ui.carregando.classList.add('saiu');
   escreverPainel(0);
   ui.painel.classList.remove('oculto');
-  const ir = (i) => {
+  const ir = (i, trecho = 0) => {
     if (i < 0 || i >= PARADAS.length) return;
-    atual = i; escreverPainel(i);
+    atual = i; parte = trecho; escreverPainel(i);
   };
   ui.avancar.addEventListener('click', () => {
+    if (proximoTrecho()) return;
     if (PARADAS[atual].final) {
-      if (!confirmou) { confirmou = true; escreverPainel(atual); } else { confirmou = false; ir(0); }
+      if (!confirmou) { confirmou = true; parte = 0; escreverPainel(atual); } else { confirmou = false; ir(0); }
     } else ir(atual + 1);
   });
-  ui.voltar.addEventListener('click', () => ir(atual - 1));
+  ui.voltar.addEventListener('click', () => {
+    if (trechoAnterior() || atual === 0) return;
+    ir(atual - 1, PARADAS[atual - 1].texto.length - 1);
+  });
 } else {
   iniciar3D();
 }
@@ -581,10 +637,10 @@ function iniciar3D() {
     s.grupo?.lookAt(posCamera(s));
   }
 
-  function voarPara(i) {
+  function voarPara(i, trecho = 0) {
     if (voando || i < 0 || i >= PARADAS.length) return;
-    const origem = paradas3D[atual];
     atual = i;
+    parte = trecho;
     voando = true;
     ui.painel.classList.add('oculto');
     escreverPainel(i);
@@ -608,8 +664,10 @@ function iniciar3D() {
     voo = null;
     const s = paradas3D[atual];
     if (s.obj) s.obj.quer = 1;
+    distSuave = s.dist;
     ui.painel.classList.remove('oculto');
   }
+  aoTrocarTexto = calcularDistancias;
 
   const suave = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
 
@@ -620,6 +678,7 @@ function iniciar3D() {
   olhar.set(0, 0, 0);
 
   let entrada = reduzido ? 1 : 0; // aproximação inicial quando abre
+  let distSuave = paradas3D[0].dist; // a câmera se reajusta devagar quando o texto muda de tamanho
 
   function quadro() {
     const dt = Math.min(relogio.getDelta(), 0.05);
@@ -643,7 +702,8 @@ function iniciar3D() {
         orbita += dt * (s.final ? 0.05 : 0.025);
         dir = s.dir.clone().applyAxisAngle(cima, orbita);
       }
-      const base = s.alvo.clone().add(dir.clone().multiplyScalar(s.dist));
+      distSuave += (s.dist - distSuave) * Math.min(1, dt * 1.5);
+      const base = s.alvo.clone().add(dir.clone().multiplyScalar(distSuave));
       if (entrada < 1) {
         entrada = Math.min(1, entrada + dt / 3.5);
         camera.position.lerpVectors(base.clone().multiplyScalar(1.6), base, suave(entrada));
@@ -667,10 +727,12 @@ function iniciar3D() {
   // ---------- controles ----------
   function avancar() {
     if (voando) return;
+    if (proximoTrecho()) return;
     const p = PARADAS[atual];
     if (p.final) {
       if (!confirmou) {
         confirmou = true;
+        parte = 0;
         explosao();
         ui.painel.classList.add('oculto');
         setTimeout(() => { escreverPainel(atual); ui.painel.classList.remove('oculto'); }, 900);
@@ -682,7 +744,10 @@ function iniciar3D() {
     }
     voarPara(atual + 1);
   }
-  function voltar() { if (!voando) voarPara(atual - 1); }
+  function voltar() {
+    if (voando || trechoAnterior() || atual === 0) return;
+    voarPara(atual - 1, PARADAS[atual - 1].texto.length - 1);
+  }
 
   ui.avancar.addEventListener('click', avancar);
   ui.voltar.addEventListener('click', voltar);

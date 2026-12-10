@@ -133,7 +133,14 @@ body.sem3d {
   text-wrap: balance;
 }
 .titulo em { font-style: italic; color: var(--ouro); }
-.texto { font-size: 16px; line-height: 1.55; color: var(--suave); text-wrap: pretty; }
+.texto {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--suave);
+  text-wrap: pretty;
+  transition: opacity 0.32s ease;
+}
+.texto.trocando { opacity: 0; }
 
 .convite {
   display: grid;
@@ -212,7 +219,7 @@ body.sem3d {
 @media (orientation: landscape) and (max-height: 520px) {
   .painel { padding: 16px 18px 14px; }
   .titulo { font-size: 24px; }
-  .texto { font-size: 14px; }
+  .texto { font-size: 15px; }
   .acoes { margin-top: 14px; }
 }
 
