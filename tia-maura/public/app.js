@@ -93,6 +93,57 @@ const PARADAS = [
   },
 ];
 
+// ---------------------------------------------------------------
+// Música de fundo: começa no primeiro toque (o celular não deixa tocar sozinho)
+// ---------------------------------------------------------------
+const VOLUME = 0.6;
+const musica = new Audio('musica.mp4?v=1');
+musica.loop = true;
+musica.preload = 'auto';
+let musicaComecou = false;
+let mudo = false;
+let fadeId = null;
+
+function fadeMusica(alvo, ms, depois) {
+  clearInterval(fadeId);
+  const inicio = musica.volume, passos = Math.max(1, Math.round(ms / 50));
+  let n = 0;
+  fadeId = setInterval(() => {
+    n++;
+    musica.volume = Math.min(1, Math.max(0, inicio + (alvo - inicio) * (n / passos)));
+    if (n >= passos) { clearInterval(fadeId); depois?.(); }
+  }, 50);
+}
+function tocarMusica() {
+  if (mudo) return;
+  const p = musica.play();
+  if (p) p.then(() => fadeMusica(VOLUME, 2500)).catch(() => {});
+}
+function botaoSom() {
+  const b = document.getElementById('som');
+  b.setAttribute('aria-pressed', String(!mudo));
+  b.setAttribute('aria-label', mudo ? 'Ligar a música' : 'Desligar a música');
+  b.classList.toggle('mudo', mudo);
+}
+function comecarMusica() {
+  if (musicaComecou) return;
+  musicaComecou = true;
+  musica.volume = 0;
+  tocarMusica();
+  document.getElementById('som').hidden = false;
+}
+document.getElementById('som').addEventListener('click', () => {
+  mudo = !mudo;
+  botaoSom();
+  if (mudo) fadeMusica(0, 400, () => musica.pause());
+  else tocarMusica();
+});
+document.addEventListener('visibilitychange', () => {
+  if (!musicaComecou || mudo) return;
+  if (document.hidden) musica.pause(); else tocarMusica();
+});
+document.getElementById('avancar').addEventListener('click', comecarMusica);
+
 const DEPOIS_DO_SIM = {
   kicker: 'Confirmado',
   titulo: 'Obrigado, <em>tia Maura</em>.',

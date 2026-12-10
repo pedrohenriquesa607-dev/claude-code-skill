@@ -83,7 +83,28 @@ body.sem3d {
   font-size: 15px;
   color: var(--suave);
 }
+.topo-dir { display: flex; align-items: center; gap: 14px; }
 .progresso { display: flex; gap: 6px; list-style: none; }
+.som {
+  pointer-events: auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--vidro);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--borda);
+  color: var(--tinta);
+  cursor: pointer;
+}
+.som:focus-visible { outline: 2px solid var(--ouro); outline-offset: 3px; }
+.som svg { width: 18px; height: 18px; fill: currentColor; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.som .desligado { display: none; }
+.som.mudo .ligado { display: none; }
+.som.mudo .desligado { display: block; }
+.som.mudo { color: var(--fraco); }
 .progresso li {
   width: 6px;
   height: 6px;

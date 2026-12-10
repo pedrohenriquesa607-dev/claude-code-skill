@@ -14,3 +14,4 @@ em forma de "viagem pela galáxia" (3D com three.js, sem build).
 - Para ter um link sem "nexcode": enviar a pasta `public/` pelo painel da Cloudflare
   (Workers e Pages > Criar > Pages > Enviar ativos), projeto `tia-maura`.
 - Ao mudar app.js ou estilo.css, aumentar o `?v=` em index.html: o servidor deixa o navegador guardar esses arquivos por 1 hora.
+- Música de fundo: `public/musica.mp4` (só áudio, AAC 64k mono; .mp4 porque o servidor dos sites só reconhece esse tipo de mídia). Fica fora do git; veio do vídeo "tia maura" no Google Drive do usuário.
