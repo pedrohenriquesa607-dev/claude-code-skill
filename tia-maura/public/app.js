@@ -4,9 +4,9 @@ import * as THREE from './three.module.min.js';
 // Dados do convite. Troque aqui quando tiver as informações.
 // ---------------------------------------------------------------
 const CONFIG = {
-  data: 'A definir',
-  horario: 'A definir',
-  local: 'A definir',
+  data: '11 de dezembro, sexta-feira',
+  horario: '12h',
+  local: 'Elvis',
   // Número para a tia Maura avisar que vai (só dígitos, com 55 e DDD).
   // Vazio = o botão "Avisar a turma" não aparece.
   whatsapp: '',
