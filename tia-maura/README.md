@@ -8,5 +8,8 @@ em forma de "viagem pela galáxia" (3D com three.js, sem build).
 - Textos de cada parada: lista `PARADAS` em `public/app.js`.
 - Fotos (`public/fotos/agua.jpg`, `livro.jpg`, `pascoa.jpg`) e `public/og.jpg` ficam fora do git
   (fotos de alunos, repositório público). Cópia delas está no site publicado.
-- Publicação: Cloudflare Pages por envio direto (painel da Cloudflare > Workers e Pages >
-  Criar > Pages > Enviar ativos), projeto `tia-maura`. Não usar o endereço da NexCode.
+- Publicado em 2026-12-10 em https://nexcode.pedrohenriquesa607.workers.dev/tia-maura/
+  (`python3 tasks/tasks_cli.py site-publish tia-maura tia-maura/public`), autorizado pelo usuário
+  porque o prazo era o dia seguinte e não havia como criar um site novo sem chave da Cloudflare.
+- Para ter um link sem "nexcode": enviar a pasta `public/` pelo painel da Cloudflare
+  (Workers e Pages > Criar > Pages > Enviar ativos), projeto `tia-maura`.

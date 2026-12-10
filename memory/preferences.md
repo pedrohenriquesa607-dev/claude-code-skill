@@ -15,4 +15,5 @@ Como o usuário gosta que eu trabalhe. Formato de cada entrada:
 - _(a preencher)_
 
 ## Evitar
-- _(a preencher)_
+- Não usar a marca/endereço NexCode em projetos pessoais: o nome NexCode é só para sites que ele vende. (2026-12-10)
+- Não quer passar chave de API da Cloudflare para o ambiente. (2026-12-10)
